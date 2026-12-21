@@ -583,6 +583,7 @@ Daily coding exercises, challenges, and snippets to enhance programming skills i
 | [0969-pancake-sorting](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/0969-pancake-sorting) |
 | [1014-k-closest-points-to-origin](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/1014-k-closest-points-to-origin) |
 | [1129-longest-string-chain](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/1129-longest-string-chain) |
+| [1200-minimum-absolute-difference](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/1200-minimum-absolute-difference) |
 | [1256-rank-transform-of-an-array](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/1256-rank-transform-of-an-array) |
 | [1331-rank-transform-of-an-array](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/1331-rank-transform-of-an-array) |
 | [1353-find-resultant-array-after-removing-anagrams](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/1353-find-resultant-array-after-removing-anagrams) |
@@ -1020,6 +1021,7 @@ Daily coding exercises, challenges, and snippets to enhance programming skills i
 | [1111-minimum-score-triangulation-of-polygon](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/1111-minimum-score-triangulation-of-polygon) |
 | [1129-longest-string-chain](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/1129-longest-string-chain) |
 | [1171-shortest-path-in-binary-matrix](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/1171-shortest-path-in-binary-matrix) |
+| [1200-minimum-absolute-difference](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/1200-minimum-absolute-difference) |
 | [1227-number-of-equivalent-domino-pairs](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/1227-number-of-equivalent-domino-pairs) |
 | [1256-rank-transform-of-an-array](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/1256-rank-transform-of-an-array) |
 | [1266-minimum-time-visiting-all-points](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/1266-minimum-time-visiting-all-points) |
