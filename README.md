@@ -902,6 +902,7 @@ Daily coding exercises, challenges, and snippets to enhance programming skills i
 | [0128-longest-consecutive-sequence](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/0130-surrounded-regions) |
 | [0135-candy](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/0135-candy) |
+| [0136-single-number](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/0136-single-number) |
 | [0149-max-points-on-a-line](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/0149-max-points-on-a-line) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0152-maximum-product-subarray](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/0152-maximum-product-subarray) |
@@ -2182,6 +2183,7 @@ Daily coding exercises, challenges, and snippets to enhance programming skills i
 |  |
 | ------- |
 | [0078-subsets](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/0078-subsets) |
+| [0136-single-number](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/0136-single-number) |
 | [0187-repeated-dna-sequences](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/0187-repeated-dna-sequences) |
 | [0231-power-of-two](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/0231-power-of-two) |
 | [0287-find-the-duplicate-number](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/0287-find-the-duplicate-number) |
