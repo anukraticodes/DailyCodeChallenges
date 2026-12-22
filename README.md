@@ -2362,4 +2362,8 @@ Daily coding exercises, challenges, and snippets to enhance programming skills i
 |  |
 | ------- |
 | [0986-interval-list-intersections](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/0986-interval-list-intersections) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
