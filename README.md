@@ -866,6 +866,7 @@ Daily coding exercises, challenges, and snippets to enhance programming skills i
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/0015-3sum) |
@@ -1418,6 +1419,7 @@ Daily coding exercises, challenges, and snippets to enhance programming skills i
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/0030-substring-with-concatenation-of-all-words) |
