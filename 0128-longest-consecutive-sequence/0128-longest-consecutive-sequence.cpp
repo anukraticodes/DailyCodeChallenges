@@ -4,16 +4,18 @@ public:
         ios_base::sync_with_stdio(false);
         cin.tie(nullptr);
         if(nums.size()<=1) return nums.size();
-        std::unordered_set<int> ints(nums.begin(), nums.end());
+        unordered_set<int> mp;
+        for(int i=0; i<nums.size(); i++) mp.insert(nums[i]);
 
-        int ans=0;
-        for(auto num:ints){
-            if (ints.find(num - 1) != ints.end()) continue;
-            int curr=1;
-            while(ints.find(++num) != ints.end()){
+        int curr=0, ans=INT_MIN;
+        for(auto num:mp){
+            if (mp.count(num - 1)) continue;
+            while(mp.count(num)){
                 curr++;
+                num++;
             }
             ans=max(ans, curr);
+            curr=0;
         }
         return ans;
     }
