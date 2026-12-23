@@ -1,18 +1,19 @@
 class Solution {
 public:
     int longestConsecutive(vector<int>& nums) {
-        unordered_set<int> st(nums.begin(), nums.end());
+        ios_base::sync_with_stdio(false);
+        cin.tie(nullptr);
+        if(nums.size()<=1) return nums.size();
+        std::unordered_set<int> ints(nums.begin(), nums.end());
+
         int ans=0;
-        for(auto it:st){
-            if(st.find(it-1)==st.end()){
-                int curr=it;
-                int cnt=1;
-                while(st.find(curr+1)!=st.end()){
-                    curr++;
-                    cnt++;
-                }
-                ans=max(ans, cnt);
+        for(auto num:ints){
+            if (ints.find(num - 1) != ints.end()) continue;
+            int curr=1;
+            while(ints.find(++num) != ints.end()){
+                curr++;
             }
+            ans=max(ans, curr);
         }
         return ans;
     }
