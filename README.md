@@ -1695,6 +1695,7 @@ Daily coding exercises, challenges, and snippets to enhance programming skills i
 | [1951-find-the-winner-of-the-circular-game](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/1951-find-the-winner-of-the-circular-game) |
 | [2021-remove-all-occurrences-of-a-substring](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/2021-remove-all-occurrences-of-a-substring) |
 | [2048-build-array-from-permutation](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/2048-build-array-from-permutation) |
+| [2177-find-three-consecutive-integers-that-sum-to-a-given-number](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/2177-find-three-consecutive-integers-that-sum-to-a-given-number) |
 | [2260-divide-a-string-into-groups-of-size-k](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/2260-divide-a-string-into-groups-of-size-k) |
 | [2265-partition-array-according-to-given-pivot](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/2265-partition-array-according-to-given-pivot) |
 | [2271-rearrange-array-elements-by-sign](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/2271-rearrange-array-elements-by-sign) |
@@ -1769,6 +1770,7 @@ Daily coding exercises, challenges, and snippets to enhance programming skills i
 | [2147-number-of-ways-to-divide-a-long-corridor](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/2147-number-of-ways-to-divide-a-long-corridor) |
 | [2160-minimum-operations-to-make-a-uni-value-grid](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/2160-minimum-operations-to-make-a-uni-value-grid) |
 | [2174-next-greater-numerically-balanced-number](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/2174-next-greater-numerically-balanced-number) |
+| [2177-find-three-consecutive-integers-that-sum-to-a-given-number](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/2177-find-three-consecutive-integers-that-sum-to-a-given-number) |
 | [2202-sum-of-k-mirror-numbers](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/2202-sum-of-k-mirror-numbers) |
 | [2324-find-triangular-sum-of-an-array](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/2324-find-triangular-sum-of-an-array) |
 | [2396-strictly-palindromic-number](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/2396-strictly-palindromic-number) |
