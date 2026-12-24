@@ -6,13 +6,12 @@ public:
         int j=0;
         while(i<word.size()){
             if(word[i]==target[j]){
-                j=(j+1)%3;
                 i++;
             }
             else{
                 cnt++;
-                j=(j+1)%3;
             }
+            j=(j+1)%3;
         }
         if(j!=0) cnt+=(3-j);
         return cnt;
