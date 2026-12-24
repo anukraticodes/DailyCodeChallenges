@@ -418,6 +418,7 @@ Daily coding exercises, challenges, and snippets to enhance programming skills i
 | [2483-minimum-penalty-for-a-shop](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/2483-minimum-penalty-for-a-shop) |
 | [2520-using-a-robot-to-print-the-lexicographically-smallest-string](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/2520-using-a-robot-to-print-the-lexicographically-smallest-string) |
 | [2572-append-characters-to-string-to-make-subsequence](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/2572-append-characters-to-string-to-make-subsequence) |
+| [2645-minimum-additions-to-make-valid-string](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/2645-minimum-additions-to-make-valid-string) |
 | [2691-count-vowel-strings-in-ranges](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/2691-count-vowel-strings-in-ranges) |
 | [2727-number-of-senior-citizens](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/2727-number-of-senior-citizens) |
 | [2800-minimum-string-length-after-removing-substrings](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/2800-minimum-string-length-after-removing-substrings) |
@@ -497,6 +498,7 @@ Daily coding exercises, challenges, and snippets to enhance programming skills i
 | [2572-append-characters-to-string-to-make-subsequence](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/2572-append-characters-to-string-to-make-subsequence) |
 | [2616-maximal-score-after-applying-k-operations](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/2616-maximal-score-after-applying-k-operations) |
 | [2636-maximum-subsequence-score](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/2636-maximum-subsequence-score) |
+| [2645-minimum-additions-to-make-valid-string](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/2645-minimum-additions-to-make-valid-string) |
 | [2681-put-marbles-in-bags](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/2681-put-marbles-in-bags) |
 | [2704-maximum-difference-by-remapping-a-digit](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/2704-maximum-difference-by-remapping-a-digit) |
 | [2720-minimize-the-maximum-difference-of-pairs](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/2720-minimize-the-maximum-difference-of-pairs) |
@@ -1253,6 +1255,7 @@ Daily coding exercises, challenges, and snippets to enhance programming skills i
 | [2236-maximum-twin-sum-of-a-linked-list](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/2236-maximum-twin-sum-of-a-linked-list) |
 | [2470-removing-stars-from-a-string](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/2470-removing-stars-from-a-string) |
 | [2520-using-a-robot-to-print-the-lexicographically-smallest-string](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/2520-using-a-robot-to-print-the-lexicographically-smallest-string) |
+| [2645-minimum-additions-to-make-valid-string](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/2645-minimum-additions-to-make-valid-string) |
 | [2800-minimum-string-length-after-removing-substrings](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/2800-minimum-string-length-after-removing-substrings) |
 | [3001-apply-operations-to-maximize-score](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/3001-apply-operations-to-maximize-score) |
 | [3181-find-building-where-alice-and-bob-can-meet](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/3181-find-building-where-alice-and-bob-can-meet) |
@@ -1350,6 +1353,7 @@ Daily coding exercises, challenges, and snippets to enhance programming skills i
 | [2415-count-the-number-of-ideal-arrays](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/2415-count-the-number-of-ideal-arrays) |
 | [2554-minimum-total-distance-traveled](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/2554-minimum-total-distance-traveled) |
 | [2586-longest-square-streak-in-an-array](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/2586-longest-square-streak-in-an-array) |
+| [2645-minimum-additions-to-make-valid-string](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/2645-minimum-additions-to-make-valid-string) |
 | [2808-painting-the-walls](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/2808-painting-the-walls) |
 | [3129-find-all-possible-stable-binary-arrays-i](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/3129-find-all-possible-stable-binary-arrays-i) |
 | [3142-longest-unequal-adjacent-groups-subsequence-ii](https://github.com/anukraticodes/DailyCodeChallenges/tree/master/3142-longest-unequal-adjacent-groups-subsequence-ii) |
